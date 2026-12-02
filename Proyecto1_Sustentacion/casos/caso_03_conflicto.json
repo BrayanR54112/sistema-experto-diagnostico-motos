@@ -1,0 +1,66 @@
+{
+  "caso": "Motocicleta 110cc carburada parqueada un puente festivo que no prende tras insistir con el choque",
+  "rol": "conflicto",
+  "hechos": {
+    "sintoma_principal": {
+      "valor": "no_enciende",
+      "cf": 1.0,
+      "origen": "Reporte del motociclista tras dejar la moto parqueada todo el puente festivo e intentar prenderla sin exito",
+      "clase": "inicial"
+    },
+    "llave_gasolina_abierta": {
+      "valor": "si",
+      "cf": 1.0,
+      "origen": "Verificacion manual y visual de la llave de gasolina abierta en posicion ON antes de dar arranque",
+      "clase": "inicial"
+    },
+    "intensidad_luces_tablero": {
+      "valor": "baja",
+      "cf": 0.9,
+      "origen": "Observacion visual del bombillo de neutro parpadeando debilmente y sonido apagado del pito al girar el switch bajo el sol del mediodia",
+      "clase": "inicial"
+    },
+    "bujia_humeda": {
+      "valor": "si",
+      "cf": 0.75,
+      "origen": "Olor penetrante a gasolina cruda cerca del carburador y rosca de la bujia humeda tras dar mas de diez patadas seguidas al crank con el choque activado",
+      "clase": "inicial"
+    },
+    "hay_chispa_bujia": {
+      "valor": "si",
+      "cf": 0.6,
+      "origen": "Prueba rapida dando patada al crank mientras acerca el cable al motor; cree ver una chispa muy tenue pero el reflejo del sol en la calle no le dejo ver con total seguridad",
+      "clase": "inicial"
+    },
+    "humo_negro_escape": {
+      "valor": "no",
+      "cf": 1.0,
+      "origen": "Inspeccion visual de la boquilla del mofle limpia y sin acumulacion de hollin humedo",
+      "clase": "inicial"
+    },
+    "km_sin_cambiar_filtro": {
+      "valor": 3100,
+      "cf": 1.0,
+      "origen": "Registro llevado por el propietario en su libreta de gastos frente a la lectura actual del cuentakilometros",
+      "clase": "inicial"
+    },
+    "nivel_aceite": {
+      "valor": "normal",
+      "cf": 1.0,
+      "origen": "Verificacion visual en el ojo de buey del carter antes de intentar encender la motocicleta",
+      "clase": "inicial"
+    },
+    "ubicacion_ruido": {
+      "valor": "ninguno",
+      "cf": 1.0,
+      "origen": "Confirmacion del propietario de que la moto no presentaba golpeteos en su ultimo recorrido antes de guardarla",
+      "clase": "inicial"
+    },
+    "falla_al_acelerar": {
+      "valor": "no",
+      "cf": 1.0,
+      "origen": "Recuerdo del conductor sobre su ultimo viaje al trabajo, donde la moto anduvo sin vacios de carburacion",
+      "clase": "inicial"
+    }
+  }
+}

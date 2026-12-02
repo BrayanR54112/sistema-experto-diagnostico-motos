@@ -1,0 +1,66 @@
+{
+  "caso": "Motocicleta 125cc carburada que no prende en manana fria en Medellin tras usar el choque",
+  "rol": "concluye",
+  "hechos": {
+    "sintoma_principal": {
+      "valor": "no_enciende",
+      "cf": 1.0,
+      "origen": "Reporte directo del motociclista en una manana fria en Medellin tras accionar el arranque con el choque del carburador arriba sin lograr que el motor prenda",
+      "clase": "inicial"
+    },
+    "llave_gasolina_abierta": {
+      "valor": "si",
+      "cf": 1.0,
+      "origen": "Verificacion visual de la llave de paso debajo del tanque puesta en la posicion vertical ON (abierta)",
+      "clase": "inicial"
+    },
+    "intensidad_luces_tablero": {
+      "valor": "alta",
+      "cf": 1.0,
+      "origen": "Observacion visual del testigo verde de neutro y la farola encendiendo con buen brillo al abrir el switch",
+      "clase": "inicial"
+    },
+    "bujia_humeda": {
+      "valor": "si",
+      "cf": 0.85,
+      "origen": "Revision del usuario al soltar la bujia con el copa-bujias de la moto; siente olor fuerte a gasolina y ve la punta mojada, aunque el sotano tiene poca luz",
+      "clase": "inicial"
+    },
+    "hay_chispa_bujia": {
+      "valor": "si",
+      "cf": 0.9,
+      "origen": "Prueba visual poniendo la rosca de la bujia contra las aletas del cilindro mientras acciona el boton de start",
+      "clase": "inicial"
+    },
+    "humo_negro_escape": {
+      "valor": "no",
+      "cf": 1.0,
+      "origen": "Revision visual de la salida del mofle sin rastro de humo negro en el recorrido de la noche anterior",
+      "clase": "inicial"
+    },
+    "km_sin_cambiar_filtro": {
+      "valor": 1800,
+      "cf": 1.0,
+      "origen": "Calculo entre el kilometraje actual del tacometro y el anotado en el sticker del ultimo mantenimiento preventivo",
+      "clase": "inicial"
+    },
+    "nivel_aceite": {
+      "valor": "normal",
+      "cf": 1.0,
+      "origen": "Lectura del visor de vidrio en la tapa derecha del carter sosteniendo la moto sobre el gato central en piso plano",
+      "clase": "inicial"
+    },
+    "ubicacion_ruido": {
+      "valor": "ninguno",
+      "cf": 1.0,
+      "origen": "Percepcion auditiva del duenio, quien confirma que la moto trabajaba parejo y sin ruidos extranios el dia anterior",
+      "clase": "inicial"
+    },
+    "falla_al_acelerar": {
+      "valor": "no",
+      "cf": 1.0,
+      "origen": "Recuerdo del conductor sobre el ultimo trayecto, donde el carburador respondio sin ahogos ni tirones",
+      "clase": "inicial"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+SISTEMA EXPERTO - DIAGNOSTICO DE FALLAS EN MOTOS CARBURADAS (Proyecto 1, sustentacion final)
+
+Como abrirlo (solo Python 3, no hay que instalar nada):
+    python correr.py          (en algunos equipos: python3 correr.py  o  py correr.py)
+
+Archivos: correr.py (motor + interfaz), bc.json (12 reglas), casos/ (3 casos del avance 1).
+Otros modos: --consola (respaldo) y --prueba (verifica los 3 casos sin pantalla).
+
+En la interfaz: elige el caso, "Iniciar consulta" y "Responder" (o Enter).
+Para cambiar un dato en vivo, cambia la opcion marcada antes de responder.
+"EOF
+cd /home/claude && rm -rf p1/__pycache__ && zip -qr Proyecto1_Sustentacion_Bolivar_Rivera_Soto.zip p1 && mkdir -p /mnt/user-data/outputs && cp Proyecto1_Sustentacion_Bolivar_Rivera_Soto.zip /mnt/user-data/outputs/ && ls /mnt/user-data/outputs

@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Empaquetado y distribucion Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Cachés de pruebas y herramientas Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Variables de entorno y archivos locales/sensibles
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Configuraciones locales de editores e IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Archivos temporales y logs
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+~$*
+
+# Windows y macOS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store

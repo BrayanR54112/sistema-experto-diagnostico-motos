@@ -1,0 +1,66 @@
+{
+  "caso": "Motocicleta 150cc carburada que pierde fuerza subiendo una loma con filtro de aire reciente",
+  "rol": "no_concluye",
+  "hechos": {
+    "sintoma_principal": {
+      "valor": "pierde_fuerza",
+      "cf": 1.0,
+      "origen": "Reporte del motociclista al notar que la moto se queda sin potencia subiendo una loma empinada con parrillero",
+      "clase": "inicial"
+    },
+    "llave_gasolina_abierta": {
+      "valor": "si",
+      "cf": 1.0,
+      "origen": "Inspeccion visual del grifo de combustible debajo del tanque confirmado en la posicion de reserva (abierta)",
+      "clase": "inicial"
+    },
+    "intensidad_luces_tablero": {
+      "valor": "alta",
+      "cf": 1.0,
+      "origen": "Observacion directa de los testigos del tablero y el pito funcionando con intensidad normal",
+      "clase": "inicial"
+    },
+    "bujia_humeda": {
+      "valor": "no",
+      "cf": 1.0,
+      "origen": "Revision previa del electrodo de la bujia encontrando aspecto seco y color ladrillo normal",
+      "clase": "inicial"
+    },
+    "hay_chispa_bujia": {
+      "valor": "si",
+      "cf": 1.0,
+      "origen": "Confirmacion directa dado que el motor prende al primer intento y sostiene las minimas en ralenti",
+      "clase": "inicial"
+    },
+    "humo_negro_escape": {
+      "valor": "si",
+      "cf": 0.7,
+      "origen": "Vistazo rapido del conductor por el espejo retrovisor en plena subida; le parecio ver humo oscuro saliendo del mofle pero llovia fuerte y el visor del casco estaba empaniado",
+      "clase": "inicial"
+    },
+    "km_sin_cambiar_filtro": {
+      "valor": 2100,
+      "cf": 1.0,
+      "origen": "Dato verificado en la factura del centro de servicio autorizado comparada contra el odometro de la moto",
+      "clase": "inicial"
+    },
+    "nivel_aceite": {
+      "valor": "normal",
+      "cf": 1.0,
+      "origen": "Medicion con la bayoneta del tapon de aceite mostrando el nivel justo en la cuadricula superior",
+      "clase": "inicial"
+    },
+    "ubicacion_ruido": {
+      "valor": "ninguno",
+      "cf": 1.0,
+      "origen": "Percepcion auditiva del conductor al rodar, sin detectar sonidos metalicos en la cadena ni en la culata",
+      "clase": "inicial"
+    },
+    "falla_al_acelerar": {
+      "valor": "no",
+      "cf": 0.8,
+      "origen": "Sensacion en el punio del acelerador; siente la moto pesada subiendo pero sin tirones bruscos, aunque duda un poco por el mal estado de la via",
+      "clase": "inicial"
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "nombre": "Diagnostico de fallas en motocicletas carburadas a gasolina en Colombia",
+  "reglas": [
+    {
+      "id": "r01",
+      "prioridad": 98,
+      "cf": 0.92,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "no_enciende"
+        ],
+        [
+          "llave_gasolina_abierta",
+          "==",
+          "no"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "llave_gasolina_cerrada_casa"
+      ],
+      "porque": "En las motocicletas carburadas que circulan en Colombia es muy común cerrar la llave de paso del tanque por seguridad al parquear; si se olvida abrirla o pasarla a reserva, la cuba del carburador se queda sin gasolina y basta con girar el grifo en casa para encender."
+    },
+    {
+      "id": "r02",
+      "prioridad": 92,
+      "cf": 0.85,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "no_enciende"
+        ],
+        [
+          "intensidad_luces_tablero",
+          "==",
+          "baja"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "bateria_descargada_casa"
+      ],
+      "porque": "Cuando la moto no da arranque eléctrico y los testigos del tablero o el pito pierden fuerza al abrir el switch, lo primero por revisar es una batería descargada o bornes sulfatados, lo cual el dueño puede verificar o solucionar en casa iniciando con el pedal de crank."
+    },
+    {
+      "id": "r03",
+      "prioridad": 85,
+      "cf": 0.7,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "no_enciende"
+        ],
+        [
+          "bujia_humeda",
+          "==",
+          "si"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "bujia_ahogada_casa"
+      ],
+      "porque": "En mañanas frías es frecuente abusar del choque del carburador y del acelerador al intentar prender la moto, inundando el cilindro de gasolina y mojando la bujía; retirarla, secar el electrodo y darle patadas al crank sin bujía permite prenderla en casa."
+    },
+    {
+      "id": "r04",
+      "prioridad": 80,
+      "cf": 0.65,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "se_recalienta"
+        ],
+        [
+          "nivel_aceite",
+          "==",
+          "bajo"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "nivel_aceite_bajo_casa"
+      ],
+      "porque": "En motores cuatro tiempos enfriados por aire, andar en el tráfico urbano con el nivel de aceite por debajo del mínimo dispara la temperatura por fricción; el motociclista puede completar el aceite 20W-50 en casa antes de sufrir un daño de cilindro."
+    },
+    {
+      "id": "r05",
+      "prioridad": 75,
+      "cf": 0.78,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "ruidos_raros"
+        ],
+        [
+          "ubicacion_ruido",
+          "==",
+          "cadena_trasera"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "cadena_destemplada_casa"
+      ],
+      "porque": "Un traqueteo o roce metálico en la rueda trasera al pasar por resaltos o huecos suele deberse al kit de arrastre con la cadena destemplada o reseca por la lluvia, ajuste sencillo que el usuario puede hacer en casa tensando y lubricando la cadena."
+    },
+    {
+      "id": "r06",
+      "prioridad": 70,
+      "cf": 0.82,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "pierde_fuerza"
+        ],
+        [
+          "humo_negro_escape",
+          "==",
+          "si"
+        ],
+        [
+          "km_sin_cambiar_filtro",
+          ">",
+          5000
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "filtro_aire_sucio_casa"
+      ],
+      "porque": "Si la moto se cuelga subiendo lomas, bota humo negro por el mofle y lleva más de 5000 kilómetros sin cambio de filtro en vías con polvo y polución, el paso de aire al carburador está obstruido; cambiar o limpiar el elemento filtrante en casa devuelve la potencia."
+    },
+    {
+      "id": "r07",
+      "prioridad": 60,
+      "cf": 0.62,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "tirones_al_andar"
+        ],
+        [
+          "falla_al_acelerar",
+          "==",
+          "si"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "carburador_sucio_taller"
+      ],
+      "porque": "Los jaloneos o vacíos al abrir el acelerador indican agua o sedimentos de gasolina tapando los chicleres de alta o baja dentro de la cuba del carburador, trabajo que requiere bajar el carburador, lavarlo y sincronizar la mezcla aire-combustible en el taller."
+    },
+    {
+      "id": "r08",
+      "prioridad": 50,
+      "cf": 0.88,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "no_enciende"
+        ],
+        [
+          "hay_chispa_bujia",
+          "==",
+          "no"
+        ],
+        [
+          "intensidad_luces_tablero",
+          "==",
+          "alta"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "bobina_encendido_taller"
+      ],
+      "porque": "Cuando la batería tiene buena carga pero al probar el capuchón contra el cilindro no salta chispa en la bujía, hay una avería en la bobina de alta, la bobina pulsora o el CDI que exige revisión con multímetro en un taller de electricidad de motos."
+    },
+    {
+      "id": "r09",
+      "prioridad": 40,
+      "cf": 0.55,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "ruidos_raros"
+        ],
+        [
+          "ubicacion_ruido",
+          "==",
+          "motor_arriba"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "valvulas_descalibradas_taller"
+      ],
+      "porque": "Un cascabeleo o golpeteo fino similar a una máquina de coser en la culata (parte alta del motor) apunta a balancines y válvulas con holgura excesiva, ajuste delicado que requiere calibración con galgas milimétricas por un mecánico en el taller."
+    },
+    {
+      "id": "r10",
+      "prioridad": 65,
+      "cf": 0.72,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "tirones_al_andar"
+        ],
+        [
+          "humo_negro_escape",
+          "==",
+          "si"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "flote_carburador_pegado_taller"
+      ],
+      "porque": "Cuando la moto tironea andando y al mismo tiempo bota humo negro por el mofle, la aguja del flote o punzón del carburador suele estar pegada dejando pasar exceso de gasolina a la cuba; requiere desarme y ajuste de nivel en el taller."
+    },
+    {
+      "id": "r11",
+      "prioridad": 45,
+      "cf": 0.68,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "se_recalienta"
+        ],
+        [
+          "nivel_aceite",
+          "==",
+          "normal"
+        ],
+        [
+          "falla_al_acelerar",
+          "==",
+          "si"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "mezcla_pobre_carburador_taller"
+      ],
+      "porque": "Si el motor se recalienta teniendo buen nivel de aceite y además presenta ahogos al acelerar, está trabajando con mezcla pobre de gasolina por el tornillo de aire mal graduado o entrada de aire falso en el conector del carburador, lo cual debe sincronizarse en el taller."
+    },
+    {
+      "id": "r12",
+      "prioridad": 35,
+      "cf": 0.58,
+      "si": [
+        [
+          "sintoma_principal",
+          "==",
+          "pierde_fuerza"
+        ],
+        [
+          "ubicacion_ruido",
+          "==",
+          "motor_arriba"
+        ]
+      ],
+      "entonces": [
+        "diagnostico",
+        "desgaste_anillos_cilindro_taller"
+      ],
+      "porque": "La pérdida notable de fuerza en subidas acompañada de golpeteo en la parte alta del motor indica pérdida de compresión por desgaste de anillos, pistón o cilindro, reparación mayor que exige rectificación o cambio de kit de cilindro en el taller."
+    }
+  ]
+}
