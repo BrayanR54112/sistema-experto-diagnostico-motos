@@ -1,15 +1,27 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
+*.pyc
 *$py.class
 *.so
 
 # Entornos virtuales
 .venv/
+backend/.venv/
 venv/
 ENV/
 env/
 .virtualenv/
+
+# Frontend (Node / Vite / React)
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+.vite/
+npm-debug.log*
 
 # Empaquetado y distribucion Python
 build/
@@ -30,6 +42,7 @@ htmlcov/
 .env
 .env.*
 !.env.example
+!frontend/.env.example
 *.local
 *.pem
 *.key
